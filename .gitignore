@@ -1,0 +1,7 @@
+.local/
+.nuget/
+bin/
+obj/
+TestResults/
+*.user
+*.suo
